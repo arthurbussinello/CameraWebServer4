@@ -1,0 +1,16 @@
+# WiFi credentials (never commit these)
+credentials.h
+
+# Build/IDE artifacts
+*.bak
+*.tmp
+*.*.old
+.DS_Store
+.vscode/
+
+# Arduino build output (if applicable)
+/build/
+/tmp/
+
+# OS files
+Thumbs.db
